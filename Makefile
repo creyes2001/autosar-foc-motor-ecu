@@ -15,6 +15,7 @@ INCLUDE_DIRS = $(STM_INCLUDE_DIR)\
 			   ./Mcal/Pwm\
 			   ./Mcal/Gpt\
 			   ./Mcal/I2c\
+			   ./Mcal/Spi\
 			   ./Platform/Nvic\
 			   ./Common
  
@@ -43,6 +44,8 @@ SOURCES = main.c\
 		  Mcal/I2c/i2c.c\
 		  Mcal/I2c/i2c_cfg.c\
 		  Mcal/I2c/i2c_irq.c\
+		  Mcal/Spi/spi.c\
+		  Mcal/Spi/spi_cfg.c\
 		  Platform/Nvic/nvic.c\
 		  $(STM_STARTUP_DIR)/system_stm32g4xx.c
  
@@ -56,6 +59,7 @@ vpath %.c . \
 	Mcal/Pwm\
 	Mcal/Gpt\
 	Mcal/I2c\
+	Mcal/Spi\
 	Platform/Nvic
 
 C_OBJS = $(patsubst %.c,$(OBJ_DIR)/%.o,$(notdir $(SOURCES)))
